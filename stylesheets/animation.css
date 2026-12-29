@@ -1,0 +1,1 @@
+@keyframes neonPulse{0%,100%{text-shadow:0 0 8px #ff3bd4,0 0 22px #ff3bd477}50%{text-shadow:0 0 14px #ff3bd4,0 0 38px #ff3bd499}}.hero h1{animation:neonPulse 3.5s ease-in-out infinite}@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
